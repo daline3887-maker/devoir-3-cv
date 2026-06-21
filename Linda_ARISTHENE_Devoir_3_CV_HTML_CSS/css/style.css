@@ -84,11 +84,10 @@ h2 {
 
 .contact-grid {
     display: grid;
-    grid-template-columns: 230px 180px;
-    column-gap: 55px;
-    row-gap: 14px;
-    width: fit-content;
-    margin: 25px 150px 00 200px;
+    grid-template-columns: repeat(2, 150px);
+    gap: 10px 25px;
+    justify-content: center;
+    margin-top: 25px;
     text-align: left;
 }
 
@@ -104,15 +103,6 @@ h2 {
     width: 18px;
     text-align: center;
     flex-shrink: 0;
-}
-
-.contact-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 150px);
-    gap: 10px 25px;
-    justify-content: center;
-    margin-top: 25px;
-    text-align: left;
 }
 
 a {
